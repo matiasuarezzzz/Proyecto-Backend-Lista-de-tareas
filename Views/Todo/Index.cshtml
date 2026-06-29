@@ -24,10 +24,61 @@
                                 <input type="checkbox" class="done-checkbox">
                                 <input type="hidden" name="id" value="@item.Id">
                             </form>
+                            <td>
+                                <button class="btn btn-warning btn-sm"
+                                        data-bs-toggle="offcanvas"
+                                        data-bs-target="#editar@(item.Id)">
+                                    Editar
+                                </button>
+                            </td>
                         </td>
                 <td>@item.Title</td>
                 <td>@item.DueAt.Humanize()</td>
             </tr>
+
+            <div class="offcanvas offcanvas-end"
+                 tabindex="-1"
+                 id="editar@(item.Id)">
+
+                <div class="offcanvas-header">
+                    <h5>Editar tarea</h5>
+
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="offcanvas">
+                    </button>
+                </div>
+
+                <div class="offcanvas-body">
+
+                    <form asp-action="EditItem" method="post">
+
+                        <input type="hidden" name="Id" value="@item.Id"/>
+
+                        <div class="mb-3">
+                            <label>Título</label>
+                            <input class="form-control"
+                                   name="Title"
+                                   value="@item.Title"/>
+                        </div>
+
+                        <div class="mb-3">
+                            <label>Fecha</label>
+                            <input class="form-control"
+                                   type="datetime-local"
+                                   name="DueAt"
+                                   value="@(item.DueAt?.ToString("yyyy-MM-ddTHH:mm") ?? "")">
+                        </div>
+
+                        <button class="btn btn-success">
+                            Guardar
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
             
         }
     </table>

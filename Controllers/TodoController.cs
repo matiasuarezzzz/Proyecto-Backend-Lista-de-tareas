@@ -97,6 +97,22 @@ namespace AspNetCoreTodo.Controllers
             }
             return RedirectToAction("Index");
         }
-        
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> EditItem(TodoItem item)
+        {
+            var currentUser = await _userManager.GetUserAsync(User);
+
+            if (currentUser == null)
+            {
+                return Challenge();
+            }
+
+            await _todoItemService.UpdateItemAsync(item, currentUser);
+
+            return RedirectToAction("Index");
+        }
+
     }
 }
