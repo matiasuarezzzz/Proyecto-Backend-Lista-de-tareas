@@ -257,7 +257,6 @@ E:\Descargas\AspNetCoreTodo\AspNetCoreTodo\obj\Debug\net10.0\compressed\v0zgfp0y
 E:\Descargas\AspNetCoreTodo\AspNetCoreTodo\obj\Debug\net10.0\compressed\yfc7ypekbg-{0}-mlv21k5csn-mlv21k5csn.gz
 E:\Descargas\AspNetCoreTodo\AspNetCoreTodo\obj\Debug\net10.0\compressed\5rt0illawv-{0}-h3x8h21k7a-h3x8h21k7a.gz
 E:\Descargas\AspNetCoreTodo\AspNetCoreTodo\obj\Debug\net10.0\compressed\095gdnrxqe-{0}-61n19gt1b8-61n19gt1b8.gz
-E:\Descargas\AspNetCoreTodo\AspNetCoreTodo\obj\Debug\net10.0\compressed\npwjtw3kdu-{0}-7y4ae14pis-7y4ae14pis.gz
 E:\Descargas\AspNetCoreTodo\AspNetCoreTodo\obj\Debug\net10.0\compressed\k81f4fw1nr-{0}-bqjiyaj88i-bqjiyaj88i.gz
 E:\Descargas\AspNetCoreTodo\AspNetCoreTodo\obj\Debug\net10.0\compressed\j5lx9xtcwz-{0}-c2jlpeoesf-c2jlpeoesf.gz
 E:\Descargas\AspNetCoreTodo\AspNetCoreTodo\obj\Debug\net10.0\compressed\jmkshgbrme-{0}-erw9l3u2r3-erw9l3u2r3.gz
@@ -331,3 +330,4 @@ E:\Descargas\AspNetCoreTodo\AspNetCoreTodo\obj\Debug\net10.0\AspNetCoreTodo.pdb
 E:\Descargas\AspNetCoreTodo\AspNetCoreTodo\obj\Debug\net10.0\AspNetCoreTodo.genruntimeconfig.cache
 E:\Descargas\AspNetCoreTodo\AspNetCoreTodo\obj\Debug\net10.0\ref\AspNetCoreTodo.dll
 E:\Descargas\AspNetCoreTodo\AspNetCoreTodo\obj\Debug\net10.0\AspNetCoreTodo.sourcelink.json
+E:\Descargas\AspNetCoreTodo\AspNetCoreTodo\obj\Debug\net10.0\compressed\npwjtw3kdu-{0}-du8g5i3swc-du8g5i3swc.gz
