@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Controllers",
+    "\\Models",
+    "\\Views\\Home",
+    "\\Views\\ManageUsers",
+    "\\wwwroot\\css"
+  ],
+  "SelectedNode": "\\Controllers\\TodoController.cs",
+  "PreviewInSolutionExplorer": false
+}

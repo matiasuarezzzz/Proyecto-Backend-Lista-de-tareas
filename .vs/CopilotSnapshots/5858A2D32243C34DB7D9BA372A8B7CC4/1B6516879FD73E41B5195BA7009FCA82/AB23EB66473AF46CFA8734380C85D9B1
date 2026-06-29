@@ -1,0 +1,51 @@
+﻿using System.Threading.Tasks;
+using AspNetCoreTodo.Data;
+using AspNetCoreTodo.Models;
+using Microsoft.EntityFrameworkCore;
+
+namespace AspNetCoreTodo.Services
+{
+    public class TodoItemService : ITodoItemService
+    {
+        private readonly ApplicationDbContext _context;
+
+        public TodoItemService(ApplicationDbContext context)
+        {
+            _context = context;
+        }
+
+        public async Task<TodoItem[]> GetIncompleteItemsAsync(ApplicationUser user)
+        {
+            return await _context.Items
+                .Where(x => x.IsDone == false)
+                .ToArrayAsync();
+        }
+        public async Task<bool> AddItemAsync(TodoItem newItem   , ApplicationUser user)
+        {
+            
+            newItem.Id = Guid.NewGuid();
+            newItem.IsDone = false;
+            newItem.UserId = user.Id;
+            _context.Items.Add(newItem);
+            var saveResult = await _context.SaveChangesAsync();
+            return saveResult == 1;
+        }
+        public async Task<bool> MarkDoneAsync(Guid id, ApplicationUser user)
+        {
+            // Busca el item en la BD cuyo Id coincida con el id recibido
+            var item = await _context.Items
+                .Where(x => x.Id == id && x.UserId == user.Id)
+                .SingleOrDefaultAsync();
+
+            // Si no encontró ningún item con ese id, retorna false
+            if (item == null) return false;
+
+            // Marca el item como completado
+            item.IsDone = true;
+
+            // Guarda los cambios en la BD
+            var saveResult = await _context.SaveChangesAsync();
+            return saveResult == 1;
+        }
+    }
+}
