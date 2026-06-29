@@ -36,7 +36,30 @@
         <!-- TODO: Add item form -->
     </div>
 </div>
-        <div class="panel-footer add-item-form">
-            @await Html.PartialAsync("AddItemPartial", new TodoItem())
+        <div class="mb-3">
+            <button class="btn btn-primary"
+                    type="button"
+                    data-bs-toggle="offcanvas"
+                    data-bs-target="#offcanvasNuevaTarea">
+                Nueva tarea
+            </button>
         </div>
 
+        <div class="offcanvas offcanvas-end"
+             tabindex="-1"
+             id="offcanvasNuevaTarea">
+
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title">Nueva tarea</h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="offcanvas">
+                </button>
+            </div>
+
+            <div class="offcanvas-body">
+                @await Html.PartialAsync("AddItemPartial", new TodoItem())
+            </div>
+
+        </div>

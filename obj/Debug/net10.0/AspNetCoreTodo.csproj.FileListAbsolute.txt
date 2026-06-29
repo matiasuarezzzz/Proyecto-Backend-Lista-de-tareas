@@ -330,3 +330,4 @@ E:\Descargas\AspNetCoreTodo\AspNetCoreTodo\obj\Debug\net10.0\refint\AspNetCoreTo
 E:\Descargas\AspNetCoreTodo\AspNetCoreTodo\obj\Debug\net10.0\AspNetCoreTodo.pdb
 E:\Descargas\AspNetCoreTodo\AspNetCoreTodo\obj\Debug\net10.0\AspNetCoreTodo.genruntimeconfig.cache
 E:\Descargas\AspNetCoreTodo\AspNetCoreTodo\obj\Debug\net10.0\ref\AspNetCoreTodo.dll
+E:\Descargas\AspNetCoreTodo\AspNetCoreTodo\obj\Debug\net10.0\AspNetCoreTodo.sourcelink.json
